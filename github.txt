@@ -1,0 +1,285 @@
+Perfecto. Vamos a estructurarlo como un proyecto real de ingeniería alojado en GitHub.
+El objetivo del repositorio será documentar el sistema de 0 → MVP → automatización.
+
+Voy a proponerte un nicho único para el MVP porque cumple tres condiciones:
+
+alta demanda turística
+
+ticket relativamente alto
+
+negocios pequeños con marketing débil
+
+Nicho elegido para el MVP
+
+Cabañas turísticas en San Martín de los Andes
+
+Motivo:
+
+el alojamiento es el primer problema del turista
+
+los dueños de cabañas valoran mucho cada consulta
+
+el lead puede valer $5–$20
+
+1. Crear el repositorio
+
+Nombre recomendado:
+
+sanmartin-tourism-leads
+
+Descripción:
+
+Sistema experimental de generación de leads turísticos
+para San Martín de los Andes (Argentina).
+
+Estructura inicial del repo:
+
+sanmartin-tourism-leads
+│
+├── README.md
+├── docs
+│   ├── mvp.md
+│   ├── lead-generation.md
+│   └── automation.md
+│
+├── data
+│   └── cabins_dataset.csv
+│
+├── scripts
+│   └── maps_scraper.py
+│
+└── forms
+    └── tourist_form_template.md
+2. README.md (versión inicial)
+
+Este README va a ser la hoja de ruta completa del proyecto.
+
+Te dejo una versión lista para pegar en GitHub.
+
+Escritura
+San Martín Tourism Lead Engine
+
+Sistema experimental para generar y vender leads turísticos en San Martín de los Andes (Argentina).
+
+El objetivo es validar un modelo simple:
+
+captar turistas → conectar con negocios locales → cobrar por lead.
+
+1. Objetivo del proyecto
+
+Construir un sistema capaz de generar $50–$200 USD mensuales con:
+
+cero inversión inicial
+
+herramientas gratuitas
+
+automatización progresiva
+
+2. Nicho MVP
+
+Sector elegido:
+
+Cabañas y alojamientos turísticos
+
+Ubicación:
+
+San Martín de los Andes
+Neuquén
+Argentina
+
+Razones:
+
+alta demanda
+
+ticket alto
+
+negocios con marketing digital limitado
+
+3. Arquitectura del sistema
+
+Flujo básico:
+
+Turista buscando alojamiento
+↓
+encuentra contenido o formulario
+↓
+deja su consulta
+↓
+el lead se envía a cabañas locales
+↓
+las cabañas pagan por recibir el contacto
+
+4. Fases del proyecto
+Fase 0 — Exploración
+
+Objetivo:
+
+Identificar y mapear negocios de alojamiento.
+
+Acciones:
+
+recopilar cabañas
+
+obtener teléfonos
+
+registrar emails
+
+construir dataset inicial
+
+Output esperado:
+
+dataset de 50–100 alojamientos.
+
+Fase 1 — MVP manual
+
+Objetivo:
+
+Generar los primeros leads manualmente.
+
+Sistema:
+
+formulario para turistas
+
+contacto manual con cabañas
+
+envío manual de leads
+
+Meta:
+
+validar que al menos 1 negocio esté dispuesto a pagar por leads.
+
+Fase 2 — Captura de turistas
+
+Fuentes gratuitas:
+
+grupos de Facebook de viajes
+
+Reddit
+
+Pinterest
+
+SEO básico
+
+Contenido inicial:
+
+guía de cabañas
+
+recomendaciones de alojamiento
+
+formulario de contacto
+
+Fase 3 — Automatización
+
+Automatización de procesos:
+
+scraping de negocios
+
+almacenamiento de leads
+
+envío automático a proveedores
+
+Herramientas posibles:
+
+Python
+
+Google Forms
+
+Zapier / Make
+
+Fase 4 — Escalado
+
+Una vez validado el modelo:
+
+expandir a otros nichos turísticos.
+
+Ejemplos:
+
+excursiones
+
+alquiler de ski
+
+transfers al aeropuerto
+
+pesca con mosca
+
+5. Métricas clave
+
+Para validar el sistema:
+
+leads generados por mes
+
+tasa de respuesta de negocios
+
+precio por lead
+
+ingresos mensuales
+
+6. Meta inicial
+
+Primer objetivo del proyecto:
+
+10 leads turísticos / mes
+
+Si cada lead se vende a $5:
+
+ingreso esperado:
+
+$50 mensuales.
+
+7. Próximos pasos
+
+construir dataset de cabañas
+
+crear formulario de turistas
+
+contactar negocios locales
+
+validar disposición de pago
+
+3. Primer paso técnico real
+
+El primer commit útil del repo debería ser:
+
+dataset inicial de cabañas
+
+Objetivo:
+
+50 alojamientos
+
+Campos:
+
+nombre
+telefono
+email
+web
+direccion
+google_maps_link
+4. Segunda pieza del sistema
+
+Formulario de turistas con Google Forms.
+
+Preguntas:
+
+fecha de llegada
+fecha de salida
+cantidad de personas
+presupuesto aproximado
+email
+
+Cada respuesta = lead potencial vendible.
+
+5. Qué valida el MVP
+
+El MVP no busca tráfico masivo.
+
+Busca validar solo esto:
+
+¿un dueño de cabaña pagaría por recibir consultas?
+
+Si la respuesta es sí, el sistema se puede escalar.
+
+✅ Si quieres, en el próximo paso podemos hacer algo muy útil para avanzar rápido:
+
+1️⃣ diseñar el script Python que extrae todas las cabañas de Google Maps
+2️⃣ construir el dataset inicial de San Martín automáticamente
+3️⃣ subirlo como primer commit real del repositorio.
